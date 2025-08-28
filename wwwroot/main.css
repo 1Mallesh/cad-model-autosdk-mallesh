@@ -2,54 +2,51 @@ body, html {
     margin: 0;
     padding: 0;
     height: 100vh;
-    font-family: ArtifaktElement;
+    font-family: "Segoe UI", Roboto, ArtifaktElement, sans-serif;
 }
 
-#header, #preview, #overlay {
-    position: absolute;
-    width: 100%;
-}
-
+/* Small centered header */
 #header {
     height: 3em;
     display: flex;
-    flex-flow: row nowrap;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: center;   /* center horizontally */
+    align-items: center;       /* center vertically */
+    gap: 0.5em;
+    background: #0078d7;
+    color: white;
+    padding: 0.3em 1em;
 }
 
-#preview, #overlay {
-    top: 3em;
-    bottom: 0;
-}
-
-#overlay {
-    z-index: 1;
-    background-color: rgba(0, 0, 0, 0.5);
-    padding: 1em;
-    display: none;
-}
-
-#overlay > .notification {
-    margin: auto;
-    padding: 1em;
-    max-width: 50%;
-    background: white;
-}
-
-#header > * {
-    height: 2em;
-    margin: 0 0.5em;
-    font-size: 1em;
-    font-family: ArtifaktElement;
-}
-
-#header .title {
-    flex: 1 0 auto;
-    height: auto;
-}
-
+/* Small dropdown */
 #models {
-    flex: 0 1 auto;
-    min-width: 2em;
+    padding: 0.3em 0.6em;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 0.9em;
+    cursor: pointer;
+}
+
+/* Small button */
+#upload {
+    padding: 0.3em 1em;
+    background: #ff7f50;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9em;
+    font-weight: 500;
+    color: white;
+    cursor: pointer;
+}
+
+#upload:hover {
+    background: #ff5722;
+}
+
+/* Autodesk viewer fills below */
+#preview, #overlay {
+    position: absolute;
+    top: 3em;  /* start below header */
+    bottom: 0;
+    width: 100%;
 }
